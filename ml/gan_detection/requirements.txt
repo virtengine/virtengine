@@ -3,7 +3,7 @@
 
 # Core dependencies (versions from requirements-deterministic.txt)
 numpy>=1.26.0
-Pillow>=12.3.0
+Pillow>=13.0.0
 
 # Testing dependencies
 pytest>=9.0.3
